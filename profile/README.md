@@ -1,6 +1,8 @@
 # ISAKit
 
-The ISAKit project aims to provide scalable, industrial-grade compiler infrastructure for doing formal methods work with modern ISA specifications. The main component is an MLIR-based compiler for ISA specification languages that can convert semantics into Lean and SMT-LIB for use in interactive and automated proofs.
+Now that formal verification is becoming more widespread thanks to AI agents, we should be using a standardized set of semantics for our proofs that are derived from official vendor sources via optimized industrial-grade tools. The goal of ISAKit is to deliver such tools.
+
+The main component of the ISAKit project is an MLIR-based compiler for ISA specification languages that can convert semantics into Lean and SMT-LIB for use in interactive and automated proofs, or C for simulation and testing.
 
 This GitHub organization holds all the repositories relevant to the project.
 
