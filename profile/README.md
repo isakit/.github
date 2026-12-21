@@ -9,5 +9,5 @@ This GitHub organization holds all the repositories relevant to the project.
 * [isakit/isakit](https://github.com/isakit/isakit): the ISAKit compiler (unreleased).
 * [isakit/isakit-test-suite](https://github.com/isakit/isakit-test-suite): the test and benchmarking suite for generated ISA simulators.
 * [isakit/aws-lc-proofs](https://github.com/isakit/aws-lc-proofs): demo proofs of routines in the AWS-LC cryptography library using ISAKit-derived Lean semantics.
-* [isakit/qbe-equiv](https://github.com/isakit/qbe-equiv): demo SMT proofs of cross-ISA equivalence checking of QBE using ISAKit-generated semantics.
+* [isakit/llvm-equiv](https://github.com/isakit/llvm-equiv): demo SMT proofs of cross-ISA equivalence checking of LLVM using ISAKit-generated semantics.
 
